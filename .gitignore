@@ -1,0 +1,20 @@
+# Build artifacts
+/builds/
+*.s9pk
+javascript/
+node_modules/
+ncc-cache
+startos/*.js
+docker-images
+
+# Private reference material and local test data (never committed)
+/references/
+
+# OS / editor cruft
+.DS_Store
+.vscode/
+*~
+*.swp
+
+# Claude Code personal settings
+.claude/settings.local.json
